@@ -1,0 +1,210 @@
+{
+  "right_answers": {
+    "open_road": {
+      "drives": 20,
+      "km": 14.11,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 6.9,
+      "worst_offset_cm": 25.6,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    },
+    "follow": {
+      "drives": 20,
+      "km": 6.83,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.0,
+      "worst_offset_cm": 19.4,
+      "smallest_gap_m": 9.59,
+      "drives_with_emergency_brake": 0
+    },
+    "sudden_stop": {
+      "drives": 20,
+      "km": 6.43,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.1,
+      "worst_offset_cm": 21.6,
+      "smallest_gap_m": 3.88,
+      "drives_with_emergency_brake": 0
+    },
+    "parked_car": {
+      "drives": 20,
+      "km": 2.31,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.1,
+      "worst_offset_cm": 23.7,
+      "smallest_gap_m": 3.89,
+      "drives_with_emergency_brake": 0
+    },
+    "pull_out": {
+      "drives": 20,
+      "km": 2.21,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.8,
+      "worst_offset_cm": 23.7,
+      "smallest_gap_m": 1.74,
+      "drives_with_emergency_brake": 15
+    },
+    "off_center": {
+      "drives": 20,
+      "km": 10.16,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 20,
+      "mean_offset_cm": 8.2,
+      "worst_offset_cm": 99.8,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    }
+  },
+  "vision": {
+    "open_road": {
+      "drives": 20,
+      "km": 14.11,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 7.7,
+      "worst_offset_cm": 31.7,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    },
+    "follow": {
+      "drives": 20,
+      "km": 6.8,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.9,
+      "worst_offset_cm": 25.5,
+      "smallest_gap_m": 9.54,
+      "drives_with_emergency_brake": 0
+    },
+    "sudden_stop": {
+      "drives": 20,
+      "km": 6.38,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.9,
+      "worst_offset_cm": 27.1,
+      "smallest_gap_m": 3.66,
+      "drives_with_emergency_brake": 0
+    },
+    "parked_car": {
+      "drives": 20,
+      "km": 2.32,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.9,
+      "worst_offset_cm": 27.9,
+      "smallest_gap_m": 3.6,
+      "drives_with_emergency_brake": 0
+    },
+    "pull_out": {
+      "drives": 20,
+      "km": 2.22,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 6.4,
+      "worst_offset_cm": 30.7,
+      "smallest_gap_m": 1.43,
+      "drives_with_emergency_brake": 16
+    },
+    "off_center": {
+      "drives": 20,
+      "km": 10.17,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 20,
+      "mean_offset_cm": 8.9,
+      "worst_offset_cm": 99.8,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    }
+  },
+  "vision_centered": {
+    "open_road": {
+      "drives": 20,
+      "km": 14.11,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 4.1,
+      "worst_offset_cm": 29.0,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    },
+    "off_center": {
+      "drives": 20,
+      "km": 9.45,
+      "crashes": 0,
+      "left_road": 1,
+      "left_lane": 20,
+      "mean_offset_cm": 6.5,
+      "worst_offset_cm": 180.8,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    }
+  },
+  "vision_in_fog": {
+    "open_road": {
+      "drives": 20,
+      "km": 14.11,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 9.8,
+      "worst_offset_cm": 35.9,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    },
+    "sudden_stop": {
+      "drives": 20,
+      "km": 6.35,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 5.5,
+      "worst_offset_cm": 24.3,
+      "smallest_gap_m": 3.71,
+      "drives_with_emergency_brake": 2
+    }
+  },
+  "vision_at_night": {
+    "open_road": {
+      "drives": 20,
+      "km": 14.1,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 4.0,
+      "worst_offset_cm": 21.0,
+      "smallest_gap_m": null,
+      "drives_with_emergency_brake": 0
+    },
+    "sudden_stop": {
+      "drives": 20,
+      "km": 5.46,
+      "crashes": 0,
+      "left_road": 0,
+      "left_lane": 0,
+      "mean_offset_cm": 4.0,
+      "worst_offset_cm": 14.2,
+      "smallest_gap_m": 6.98,
+      "drives_with_emergency_brake": 0
+    }
+  }
+}
